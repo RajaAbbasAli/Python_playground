@@ -1,0 +1,30 @@
+#string
+a="abbas ali"
+#char
+z='123'
+#int
+b=181101
+#float
+c=20.3
+#complex
+d=1j
+#list
+list=["apple","amrood","orange"]
+#tuple
+tuple=("16","23","44","34")
+#set
+set={"raja","abbas","ali"}
+#dictionary
+dictionary={"raja":"12","abbas":"13","ali":"14"}
+#frozenset
+raja=frozenset({"raja":"12","abbas":"13","ali":"14"})
+#bool
+y=True
+#bytes
+t=u"hello"
+#bytearray
+r=bytearray(5)
+#memoryview
+f = memoryview(bytes(5))
+#none
+i=None
