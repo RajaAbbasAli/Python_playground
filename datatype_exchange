@@ -1,0 +1,15 @@
+x=10
+y='12'
+z=10.12
+
+print(type(x))
+print(type(y))
+print(type(z))
+
+a=float(x)
+b=int(y)
+c=complex(z)
+
+print(type(a))
+print(type(b))
+print(type(c))
