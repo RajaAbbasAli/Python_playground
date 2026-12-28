@@ -1,0 +1,6 @@
+a="""his name is raja abbas and,
+he belongs to skardu currently ,
+he is living in lahore to make big money,
+for better survival of home in stak """
+print(a)
+print(len(a))
