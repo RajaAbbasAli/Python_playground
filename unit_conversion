@@ -1,0 +1,20 @@
+temp=70
+celcius=(temp - 32) * 5/9
+print(celcius)
+
+temp=89
+celcius=(temp-32) * 5/9
+print(celcius)
+
+temp=100
+celcius=(temp-32) * 5/9
+print(celcius)
+
+def fahrenheit_to_celcius(temp):
+    celcius=(temp-32)* 5/9
+    return celcius
+print(fahrenheit_to_celcius(70))
+print(fahrenheit_to_celcius(89))
+print(fahrenheit_to_celcius(100))
+
+
